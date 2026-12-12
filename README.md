@@ -124,6 +124,10 @@ Python-module with clustering tools for the Lifecycle Screening of Emerging Tech
 
 [Wurst](https://github.com/IndEcol/wurst) is a tool for linking and modifying industrial ecology models, with a focus on sparse matrices in life cycle assessment. It is used to add new data (e.g. better region-specific) or future scenarios to inventory databases in a reproducible and self-documenting fashion. Where is also a [Wurst examples](https://github.com/IndEcol/wurst-examples) repository.
 
+#### premise
+
+[premise](https://github.com/polca/premise) is a Python tool for prospective life cycle assessment. It projects the ecoinvent database into the future using scenarios from Integrated Assessment Models (IAMs), updating sectors and markets such as electricity, heat, fuels, transport and industrial processes. The resulting databases can be used in Brightway, Activity Browser, SimaPro and openLCA. [Citation: Sacchi et al. 2022](https://doi.org/10.1016/j.rser.2022.112311)
+
 #### Ocelot
 
 The [Ocelot project](https://ocelot.space/) is a joint effort by the Paul Scherrer Institut and the ecoinvent centre to build an open source library for applying system models in life cycle assessment. System models are a set of linking rules and assumptions, including how to handle activities that produce multiple outputs, how to construct markets in time and space, what products are substitutable, and who gets credit for the production of recyclable materials. 
