@@ -9,6 +9,7 @@ Also check out https://opensustain.tech for more open sustainability software.
 * [Life Cycle Assessment](#life-cycle-assessment)
 * [Material Flow Analysis](#material-flow-analysis)
 * [Industrial Symbiosis / Eco-Industrial Parks](#industrial-symbiosis--eco-industrial-parks)
+* [General-purpose modelling frameworks](#general-purpose-modelling-frameworks)
 * [Collaboration initiatives and data sharing platforms](#Collaboration-initiatives-and-data-sharing-platforms)
 * [Miscellaneous](#miscellaneous)
 * [Models from other commmunities](#Models-from-other-communities)
@@ -239,6 +240,13 @@ Software developed for the article [Building capacity for sustainable regional i
 
 * [WouterSpekkink/DynamicNetworks](https://github.com/WouterSpekkink/DynamicNetworks)
 * [WouterSpekkink/EventGraphLayout_0.8.2](https://github.com/WouterSpekkink/EventGraphLayout_0.8.2)
+
+## General-purpose modelling frameworks
+
+[CVXlab](https://github.com/cvxlab/cvxlab) -
+An open-source Python modelling framework for defining and solving user-defined convex optimisation models across application domains. Built on [CVXPY](https://www.cvxpy.org/), it separates mathematical formulations from numerical data, with model definitions in YAML or Excel and centralised data management through SQLite. It supports independent, sequential and integrated optimisation problems, providing a common workflow for developing, running and maintaining models.
+
+* [Documentation](https://cvxlab.readthedocs.io/en/latest/)
 
 ## <a name="Collaboration-initiatives-and-data-sharing-platforms"></a> Collaboration initiatives and data sharing platforms
 
